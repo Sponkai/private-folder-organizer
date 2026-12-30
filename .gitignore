@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+build/
+dist/
+
+# Local credentials and machine-specific settings (never commit these)
+.env
+.env.*
+config.json
+
+# Raw model replies and other temporary files created while running the demos
+.tmp/
+
+# Log written by Demo C when you try it
+*.log
+
+# Output of the Docker run (Demo D covers)
+output/
+
+# Editors and operating system
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
