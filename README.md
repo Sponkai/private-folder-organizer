@@ -9,6 +9,8 @@ It only acts inside its own `teste/` folder, in simulation mode by default.
 
 | File | What it is |
 |---|---|
+| `INSTALL.bat` | Double-click this for the guided Windows setup: checks Python and starts the app |
+| `install_app.py` | Helper used by `INSTALL.bat` (`--check` reports what is installed without changing anything) |
 | `organizador.py` | The app: a Tkinter window, plus text mode with `--json` |
 | `teste/` | The only folder the app is allowed to touch; shipped in its state *after* a demo run |
 | `teste/faturas/`, `teste/contratos/`, `teste/outros/` | Six synthetic placeholder files already sorted into type folders |
@@ -17,6 +19,17 @@ It only acts inside its own `teste/` folder, in simulation mode by default.
 
 The six shipped files are one-line text placeholders that only use the `.pdf`, `.docx`,
 `.md` and `.txt` extensions to show classification; the app never opens a file's contents.
+
+## Easy setup (Windows)
+
+1. Double-click `INSTALL.bat` in this folder.
+2. Follow the messages in the black window. If Python is missing, it opens the official
+   download page (python.org) and waits for you.
+3. The app starts in simulation mode. This demo has no AI model and needs no Ollama.
+
+The setup needs no administrator rights, changes no Windows settings, asks for no passwords
+and downloads nothing (the app only uses the Python standard library). To open the app again
+later, double-click `INSTALL.bat` again. The manual steps below do the same thing by hand.
 
 ## Before you start
 
@@ -42,8 +55,9 @@ Demo C never contacts it.
 
 ## Quick start
 
-From this folder, first put a few loose files at the top level of `teste\` (see step 1;
-the shipped folder is already sorted, so `total` is 0 as delivered):
+The easiest way on Windows is `INSTALL.bat` (see above). By hand, from this folder, first
+put a few loose files at the top level of `teste\` (see step 1; the shipped folder is already
+sorted, so `total` is 0 as delivered):
 
 ```powershell
 python organizador.py                    # window, simulation mode on
